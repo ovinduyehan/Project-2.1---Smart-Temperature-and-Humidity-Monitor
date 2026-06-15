@@ -1,0 +1,29 @@
+Project Name
+
+Smart Temperature & Humidity Monitoring System
+
+Description
+
+Developed a temperature and humidity monitoring system using an Arduino Uno and DHT22 sensor in Wokwi simulation. The system continuously measures environmental conditions and displays real-time readings through the Serial Monitor. It also classifies the environment into different states such as Normal, Hot, Humid, and Hot and Humid based on predefined threshold values.
+
+Features
+Real-time temperature monitoring
+Real-time humidity monitoring
+Environmental status detection
+Sensor data validation
+Live Serial Monitor output
+Skills Learned
+Arduino Programming (C++)
+DHT22 Sensor Interfacing
+Floating-Point Data Handling
+Conditional Logic (if, else if, else)
+Environmental Monitoring Systems
+Circuit Design & Simulation using Wokwi
+Technologies Used
+Arduino Uno
+DHT22 Temperature & Humidity Sensor
+Arduino IDE
+Wokwi Simulator
+Learning Outcome
+
+This project helped me understand how IoT systems collect environmental data, process sensor readings, and make decisions based on predefined conditions. It strengthened my knowledge of sensor integration, data handling, and embedded system programming.
